@@ -1,0 +1,11 @@
+# depslib dependency file v1.0
+1772366350 source:c:\users\lenovo\desktop\exercise\hanoi\hanoi.c
+	<stdio.h>
+	"hanoi.h"
+
+1772366350 c:\users\lenovo\desktop\exercise\hanoi\hanoi.h
+
+1772432220 source:c:\users\lenovo\desktop\exercise\hanoi\main.c
+	<stdio.h>
+	"hanoi.h"
+

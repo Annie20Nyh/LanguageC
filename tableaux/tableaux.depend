@@ -1,0 +1,11 @@
+# depslib dependency file v1.0
+1772528262 source:c:\users\lenovo\desktop\exercise\tableaux\main.c
+	<stdio.h>
+	"tab.h"
+
+1772527927 c:\users\lenovo\desktop\exercise\tableaux\tab.h
+
+1772528323 source:c:\users\lenovo\desktop\exercise\tableaux\tab.c
+	<stdio.h>
+	"tab.h"
+

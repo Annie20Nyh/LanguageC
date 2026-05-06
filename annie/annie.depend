@@ -1,0 +1,13 @@
+# depslib dependency file v1.0
+1774514857 source:c:\users\lenovo\desktop\exercise\annie\annie.c
+	<stdio.h>
+	<string.h>
+	"annie.h"
+
+1774510025 c:\users\lenovo\desktop\exercise\annie\annie.h
+
+1774511499 source:c:\users\lenovo\desktop\exercise\annie\main.c
+	<stdio.h>
+	<stdlib.h>
+	"annie.h"
+

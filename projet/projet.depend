@@ -1,0 +1,13 @@
+# depslib dependency file v1.0
+1774462857 source:c:\users\lenovo\desktop\exercise\projet\projet.c
+	<stdio.h>
+	"projet.h"
+
+1774461899 c:\users\lenovo\desktop\exercise\projet\projet.h
+
+1774462090 source:c:\users\lenovo\desktop\exercise\projet\main.c
+	<stdio.h>
+	<stdlib.h>
+	<stdio.h>
+	"projet.h"
+

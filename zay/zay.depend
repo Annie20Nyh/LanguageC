@@ -1,0 +1,11 @@
+# depslib dependency file v1.0
+1772614515 source:c:\users\lenovo\desktop\exercise\zay\main.c
+	<stdio.h>
+	<stdlib.h>
+
+1772614479 source:c:\users\lenovo\desktop\exercise\zay\zay.c
+	<stdio.h>
+	"zay.h"
+
+1772613949 c:\users\lenovo\desktop\exercise\zay\zay.h
+

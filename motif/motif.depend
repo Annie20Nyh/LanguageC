@@ -1,0 +1,9 @@
+# depslib dependency file v1.0
+1772441826 source:c:\users\lenovo\desktop\exercise\motif\main.c
+	<stdio.h>
+	<stdlib.h>
+
+1772435284 c:\users\lenovo\desktop\exercise\motif\motif.h
+
+1772441714 source:c:\users\lenovo\desktop\exercise\motif\motif.c
+

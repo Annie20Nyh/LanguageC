@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1773924357 source:c:\users\lenovo\desktop\exercise\matrice\main.c
+	<stdio.h>
+	<stdlib.h>
+
+1773922826 source:c:\users\lenovo\desktop\exercise\matrice\matrice.c
+	<stdio.h>
+
