@@ -7,7 +7,7 @@ int main() {
     int i = 0, j = 0, k = 0, debut, fin;
     int verif = 1;
 
-    printf("Entrez une caracteres : ");
+    printf("Entrez une caracteres :");
     fgets(chaine, sizeof(chaine), stdin);
 
 

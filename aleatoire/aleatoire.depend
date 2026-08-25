@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1771403193 source:c:\users\lenovo\desktop\exercise\aleatoire\main.c
+	<stdio.h>
+	<stdlib.h>
+	<stdio.h>
+	<stdlib.h>
+	<math.h>
+

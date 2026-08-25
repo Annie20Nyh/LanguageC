@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1772003081 source:c:\users\lenovo\desktop\exercise\multy\main.c
+	<stdio.h>
+	<stdlib.h>
+
